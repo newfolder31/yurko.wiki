@@ -40,3 +40,28 @@ Method: __POST__
   "street" : "Соборная"
 }
 ```
+
+# Authorization
+## Login
+
+endpoint url:
+
+> .../api/v0/login
+
+Method: __POST__
+
+### Content
+```javascript
+{
+  "email": "test@mail.com",
+  "password": "123456789"
+}
+```
+
+## Logout
+
+endpoint url:
+
+> .../api/v0/logout
+
+Method: __POST__
